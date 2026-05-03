@@ -1,0 +1,69 @@
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.env*
+
+# --- Node/JS ---
+node_modules/
+dist/
+build/
+.npm/
+.npmrc
+
+# --- VSCode ---
+.vscode/
+.history/
+
+# --- OS/Editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# --- Dotnet ---
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+*.dbmdl
+*.log
+*.vspscc
+*.vssscc
+*.pdb
+*.cache
+TestResults/
+*.ncrunch*
+*.vshost.*
+*.ide
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# --- Python build ---
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Misc ---
+.envrc
+*.local
+*.coverage
+coverage/
+*.sqlite3
+
+# --- Custom ---
+# Add project-specific ignores below

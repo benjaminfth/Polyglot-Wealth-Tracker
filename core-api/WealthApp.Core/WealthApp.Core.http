@@ -1,0 +1,6 @@
+@WealthApp.Core_HostAddress = http://localhost:5074
+
+GET {{WealthApp.Core_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
